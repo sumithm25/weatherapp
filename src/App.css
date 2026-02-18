@@ -1,0 +1,62 @@
+.app {
+  color: white;
+}
+
+.header {
+  padding: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.location-input input {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  color: white;
+  width: 300px;
+  max-width: 100%;
+}
+
+.location-input input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  flex: 1;
+  min-width: 150px;
+  padding: 15px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tabs button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.tabs button.active {
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.content {
+  min-height: 400px;
+}
